@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Employer Assistant Pro</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="header-title">
+                <h1>RecruitAI Pro</h1>
+                <span class="version-badge">Employer v1.1</span>
+            </div>
+        </div>
+
+        <div class="content">
+            <p class="description">
+                Screen candidate profiles against your master job description using deep-scan AI.
+            </p>
+
+            <div class="action-container">
+                <button id="upload-jd-btn" class="secondary-btn">
+                    <span class="icon">📁</span>
+                    <span class="btn-text">Upload Master JD</span>
+                </button>
+
+                <div class="divider"><span>OR</span></div>
+
+                <button id="analyze-btn" class="primary-btn hidden">
+                    <span class="icon">🔍</span>
+                    <span class="btn-text">Screen Candidate Profile</span>
+                </button>
+                
+                <div id="status-message" class="status-message hidden"></div>
+            </div>
+
+            <div id="results-display" class="results-area hidden"></div>
+        </div>
+
+        <div class="footer">
+            <div class="footer-line">
+                Role: <strong>Recruiter / Employer</strong>
+            </div>
+            <div class="footer-line">
+                Engine: <strong>DeepScan-v4</strong>
+            </div>
+        </div>
+    </div>
+
+    <script src="popup.js"></script>
+</body>
+</html>
